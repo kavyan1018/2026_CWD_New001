@@ -1,0 +1,59 @@
+string -> collection of multiple characters that are treated as a single data type. 
+
+let str1 = "Hello, World!"
+console.log(str1); 
+
+
+string indexing 
+
+H         E       L       L       O  
+str[0]  str[1]  str[2]  str[3]  str[4]
+
+
+methods of string
+
+1. length: Returns the number of characters in a string.
+2. toUpperCase(): Converts all characters in a string to uppercase.
+3. toLowerCase(): Converts all characters in a string to lowercase.
+4. charAt(index): Returns the character at the specified index.
+5. indexOf(substring): Returns the index of the first occurrence of the specified substring.
+6. slice(start, end): Extracts a section of a string and returns it as a new string.
+7. substring(start, end): Similar to slice(), but does not accept negative indices.
+8. concat(string1, string2, ...): Combines two or more strings and returns a new string.
+9. trim(): Removes whitespace from both ends of a string.
+10. includes(substring): Checks if a string contains the specified substring and returns true or false.
+11. replace(searchValue, newValue): Replaces occurrences of a specified value with a new value in a string.
+12. split(separator): Splits a string into an array of substrings based on the specified separator.
+13. repeat(count): Returns a new string that repeats the original string a specified number of times.
+14. startsWith(substring): Checks if a string starts with the specified substring and returns true or false.
+15. endsWith(substring): Checks if a string ends with the specified substring and returns true or false.
+16. match(regex): Retrieves the matches of a string against a regular expression.
+17. search(regex): Searches for a match between a string and a regular expression and returns the index of the match.
+18. padStart(targetLength, padString): Pads the current string with another string (repeated, if needed) until the resulting string reaches the given length.
+19. padEnd(targetLength, padString): Pads the current string with another string 
+
+
+Property / Method	Description
+length	Returns string length
+charAt()	Returns character at an index
+at()	Returns character, supports negative indexing
+charCodeAt()	Returns UTF-16 character code
+toUpperCase()	Converts to uppercase
+toLowerCase()	Converts to lowercase
+concat()	Combines strings
+indexOf()	Finds first occurrence
+lastIndexOf()	Finds last occurrence
+includes()	Checks whether text exists
+startsWith()	Checks starting characters
+endsWith()	Checks ending characters
+slice()	Extracts part of a string
+substring()	Extracts part of a string
+replace()	Replaces first matching text (with a string search)
+replaceAll()	Replaces all matching text
+trim()	Removes spaces from both ends
+trimStart()	Removes leading whitespace
+trimEnd()	Removes trailing whitespace
+split()	Converts string into an array
+repeat()	Repeats a string
+padStart()	Adds padding at the beginning
+padEnd()	Adds padding at the end
