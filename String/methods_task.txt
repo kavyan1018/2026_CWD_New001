@@ -1,0 +1,15 @@
+JavaScript String Methods – Practice Tasks
+1. Write a program to count the total number of words, vowels and consonants in a given string.
+
+2. Write a program to check whether a given string is a palindrome, ignoring spaces and case.
+
+3. Write a program to capitalize the first character of every word in a sentence.
+
+4. Write a program to remove duplicate characters from a string and arrange the remaining characters in alphabetical order.
+
+5. Write a program to find the frequency of each character in a given string.
+
+6. Write a program to check whether two given strings are anagrams.
+
+7. Write a program to reverse every word in a sentence without changing the order of the words.
+Is this conversation helpful so far?
