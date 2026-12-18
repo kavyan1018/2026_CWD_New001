@@ -1,0 +1,11 @@
+function delecration 
+
+function myFunction(){
+
+    // code to be executed
+
+}
+
+
+function call 
+myFunction();
